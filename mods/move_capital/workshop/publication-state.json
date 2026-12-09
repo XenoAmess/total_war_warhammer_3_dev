@@ -13,12 +13,12 @@
     "L1": "PASS",
     "L2": "PASS",
     "L3": "PASS",
-    "L4": "PENDING"
+    "L4": "PASS"
   },
   "mod_id": "move_capital",
   "owner": "76561198273714027",
   "app_id": 1142710,
-  "status": "PUBLISHED_PUBLIC_DOWNLOAD_VERIFICATION_PENDING",
+  "status": "PUBLISHED_PUBLIC_SUBSCRIBED_VERIFIED",
   "item_id": "3830651933",
   "required_items": [],
   "pack_sha256": "9b6bf0f1dd2430c53605513a9c5175687ef0bfb15c1fd8b6bb699cbd25c62769",
@@ -33,9 +33,9 @@
   "visibility": "public",
   "steam_final_mode": "offline",
   "final_offline_receipt": {
-    "observed_at_utc": "2026-12-09T20:17:06.138763+00:00",
+    "observed_at_utc": "2026-12-09T20:40:40.002645+00:00",
     "machine_id": "pc-20260924rtuf-f11af23c08",
-    "sha256": "5a981a91b38e32b16735c9518c9743387cf6f05366bba099831baa2db580f04f"
+    "sha256": "2e3c2c8fc227453b344e80f1f0e7185022b96ba7cadb1cd7800df4487ea4e077"
   },
   "launcher_metadata": {
     "pack_name": "xatw3_move_capital.pack",
@@ -112,10 +112,26 @@
   "source_code_commit": "dbd47f2f9c6921dbc97a2175ff42b0b8caba5510",
   "screenshots_status": "UPLOADED_GALLERY_AND_INLINE_BBCODE_VERIFIED",
   "anonymous_description_verification": "PASS",
-  "download_hash_verification": "PENDING",
-  "launcher_metadata_verification": "PENDING",
-  "launcher_metadata_remote": null,
-  "actual_subscription_download": null,
+  "download_hash_verification": "PASS",
+  "launcher_metadata_verification": "PASS",
+  "launcher_metadata_remote": {
+    "PACK_NAME": [
+      "xatw3_move_capital.pack"
+    ],
+    "game_version": [
+      "589824"
+    ]
+  },
+  "actual_subscription_download": {
+    "status": "PASS",
+    "mod_id": "move_capital",
+    "version": "0.2.1",
+    "item_id": "3830651933",
+    "flags": 5,
+    "sha256": "9b6bf0f1dd2430c53605513a9c5175687ef0bfb15c1fd8b6bb699cbd25c62769",
+    "bytes": 33934,
+    "observed_at_utc": "2026-12-09T20:39:01.316399+00:00"
+  },
   "gallery_readback": {
     "mod_id": "move_capital",
     "item_id": "3830651933",
@@ -252,7 +268,16 @@
       }
     ]
   },
-  "download_verification": null,
+  "download_verification": {
+    "status": "PASS",
+    "mod_id": "move_capital",
+    "version": "0.2.1",
+    "item_id": "3830651933",
+    "flags": 5,
+    "sha256": "9b6bf0f1dd2430c53605513a9c5175687ef0bfb15c1fd8b6bb699cbd25c62769",
+    "bytes": 33934,
+    "observed_at_utc": "2026-12-09T20:39:01.316399+00:00"
+  },
   "change_notes_sha256": "7115c0e3d037bf42980326d9b4c67812c79d0a244bf29fd673c830554ea88bfb",
   "final_steam_offline": {
     "schema": "xar.steam-offline-state-probe/v2",
@@ -330,21 +355,18 @@
   },
   "native_multiplayer": "NOT_RUN_USER_REQUEST",
   "pack_bytes": 33934,
-  "public_verified_at_utc": "2026-12-09T20:17:23.774595+00:00",
-  "verification_pending": [
-    "steam_subscription_download_hash",
-    "remote_launcher_metadata"
-  ],
+  "public_verified_at_utc": "2026-12-09T20:40:50.901955+00:00",
+  "verification_pending": [],
   "last_publication_record": "docs/workshop-publication-0.2.1.json",
   "steam_final_offline_receipt": {
     "schema": "xar.steam-offline-state-probe/v2",
     "machine_id": "pc-20260924rtuf-f11af23c08",
-    "observed_at_utc": "2026-12-09T20:17:06.138763+00:00",
-    "nonce": "4506540d3e9e53b010b9a9e582acb2c7",
+    "observed_at_utc": "2026-12-09T20:40:40.002645+00:00",
+    "nonce": "0220de8319713f1da81b04089b36a88b",
     "reason": "observed",
     "steam": {
-      "pid": 22980,
-      "birth_filetime": "134413209920428958",
+      "pid": 20612,
+      "birth_filetime": "134413224052919897",
       "exe": "D:\\steam\\steam.exe",
       "file_version": "11.23.65.88"
     },
@@ -360,8 +382,8 @@
     "observation_method": "native_current_user_byte",
     "native_evidence": {
       "machine_id": "pc-20260924rtuf-f11af23c08",
-      "observed_at_utc": "2026-12-09T20:17:06.138763+00:00",
-      "nonce": "4506540d3e9e53b010b9a9e582acb2c7",
+      "observed_at_utc": "2026-12-09T20:40:40.002645+00:00",
+      "nonce": "0220de8319713f1da81b04089b36a88b",
       "module_base": "140711676477440",
       "module_size": 19959808,
       "value_rva": "18653399",
@@ -374,14 +396,14 @@
         1
       ],
       "steam_before": {
-        "pid": 22980,
-        "birth_filetime": "134413209920428958",
+        "pid": 20612,
+        "birth_filetime": "134413224052919897",
         "exe": "D:\\steam\\steam.exe",
         "file_version": "11.23.65.88"
       },
       "steam_after": {
-        "pid": 22980,
-        "birth_filetime": "134413209920428958",
+        "pid": 20612,
+        "birth_filetime": "134413224052919897",
         "exe": "D:\\steam\\steam.exe",
         "file_version": "11.23.65.88"
       },
@@ -400,7 +422,7 @@
         "mtime_ns": "1794535550000000000"
       },
       "tray_manager_pointer_rva": "18645800",
-      "tray_manager_address": "1750475280768",
+      "tray_manager_address": "2758635491712",
       "tray_state_offset": "352",
       "tray_state_samples": [
         4,
@@ -409,5 +431,17 @@
     },
     "status": "offline",
     "offline_mode": true
+  },
+  "downloaded_pack_sha256": "9b6bf0f1dd2430c53605513a9c5175687ef0bfb15c1fd8b6bb699cbd25c62769",
+  "downloaded_pack_bytes": 33934,
+  "last_download": {
+    "status": "PASS",
+    "mod_id": "move_capital",
+    "version": "0.2.1",
+    "item_id": "3830651933",
+    "flags": 5,
+    "sha256": "9b6bf0f1dd2430c53605513a9c5175687ef0bfb15c1fd8b6bb699cbd25c62769",
+    "bytes": 33934,
+    "observed_at_utc": "2026-12-09T20:39:01.316399+00:00"
   }
 }

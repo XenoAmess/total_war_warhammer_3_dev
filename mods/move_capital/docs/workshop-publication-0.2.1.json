@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "PUBLISHED_PUBLIC_DOWNLOAD_VERIFICATION_PENDING",
+  "status": "PUBLISHED_PUBLIC_SUBSCRIBED_VERIFIED",
   "mod_id": "move_capital",
   "version": "0.2.1",
   "item_id": "3830651933",
@@ -11,7 +11,7 @@
   "pack_sha256": "9b6bf0f1dd2430c53605513a9c5175687ef0bfb15c1fd8b6bb699cbd25c62769",
   "pack_bytes": 33934,
   "published_at_utc": "2026-12-09T20:14:55+00:00",
-  "verified_at_utc": "2026-12-09T20:17:23.774595+00:00",
+  "verified_at_utc": "2026-12-09T20:40:50.901955+00:00",
   "acceptance_file": "acceptance-results-0.2.1.json",
   "description_sha256": "b0ee9b70d29aad71e25a8169bf1bc27b4efb7d136e8822f9e6083efcda6d521a",
   "change_notes_sha256": "7115c0e3d037bf42980326d9b4c67812c79d0a244bf29fd673c830554ea88bfb",
@@ -25,18 +25,31 @@
     "changelog": "PASS",
     "cover": "PASS"
   },
-  "subscription_download": null,
-  "remote_launcher_metadata": null,
-  "verification_pending": [
-    "steam_subscription_download_hash",
-    "remote_launcher_metadata"
-  ],
+  "subscription_download": {
+    "status": "PASS",
+    "mod_id": "move_capital",
+    "version": "0.2.1",
+    "item_id": "3830651933",
+    "flags": 5,
+    "sha256": "9b6bf0f1dd2430c53605513a9c5175687ef0bfb15c1fd8b6bb699cbd25c62769",
+    "bytes": 33934,
+    "observed_at_utc": "2026-12-09T20:39:01.316399+00:00"
+  },
+  "remote_launcher_metadata": {
+    "PACK_NAME": [
+      "xatw3_move_capital.pack"
+    ],
+    "game_version": [
+      "589824"
+    ]
+  },
+  "verification_pending": [],
   "native_multiplayer": "NOT_RUN",
   "steam_final_offline": true,
   "steam_offline_receipt": {
-    "observed_at_utc": "2026-12-09T20:17:06.138763+00:00",
+    "observed_at_utc": "2026-12-09T20:40:40.002645+00:00",
     "machine_id": "pc-20260924rtuf-f11af23c08",
-    "sha256": "5a981a91b38e32b16735c9518c9743387cf6f05366bba099831baa2db580f04f"
+    "sha256": "2e3c2c8fc227453b344e80f1f0e7185022b96ba7cadb1cd7800df4487ea4e077"
   },
   "account_activity_before_upload": {
     "owner": "76561198273714027",
@@ -46,5 +59,11 @@
     "server_date": "Wed, 09 Dec 2026 20:14:46 GMT",
     "source": "steam_community_public_profile_html",
     "response_sha256": "0b6a5fb1f7a75e13324665377ac82cb4fd9d204e4b7e7f2e192f9dc77e136842"
-  }
+  },
+  "verification_account_activity": {
+    "status": "USER_CONFIRMED_IDLE",
+    "source": "user_current_session_statement",
+    "observed_at_utc": "2026-12-09T20:29:24.5878481+00:00"
+  },
+  "download_region_restored": 202
 }

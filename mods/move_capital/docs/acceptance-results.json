@@ -2,7 +2,7 @@
   "schema_version": 1,
   "mod_id": "move_capital",
   "version": "0.2.1",
-  "release_status": "PUBLISHED_PUBLIC_DOWNLOAD_VERIFICATION_PENDING",
+  "release_status": "PUBLISHED_PUBLIC_SUBSCRIBED_VERIFIED",
   "target_game_version": "9.0.6.0",
   "target_steam_build": 27229048,
   "release_pack_sha256": "9b6bf0f1dd2430c53605513a9c5175687ef0bfb15c1fd8b6bb699cbd25c62769",
@@ -11,7 +11,7 @@
   "L1": "PASS",
   "L2": "PASS",
   "L3": "PASS",
-  "L4": "PENDING",
+  "L4": "PASS",
   "offline_tests": {
     "shared": 90,
     "mod": 49,
@@ -84,9 +84,6 @@
   },
   "workshop_upload_performed": true,
   "published_at_utc": "2026-12-09T20:14:55+00:00",
-  "publication_pending": [
-    "steam_subscription_download_hash",
-    "remote_launcher_metadata"
-  ],
+  "publication_pending": [],
   "publication_record": "workshop-publication-0.2.1.json"
 }

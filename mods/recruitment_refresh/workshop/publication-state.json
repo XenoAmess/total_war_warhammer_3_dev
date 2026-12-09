@@ -10,7 +10,7 @@
   },
   "owner": "76561198273714027",
   "app_id": 1142710,
-  "status": "PUBLISHED_PUBLIC_DOWNLOAD_VERIFICATION_PENDING",
+  "status": "PUBLISHED_PUBLIC_SUBSCRIBED_VERIFIED",
   "item_id": "3830548217",
   "required_items": [
     "3811098873"
@@ -27,16 +27,16 @@
     "L1": "PASS",
     "L2": "PASS",
     "L3": "PASS",
-    "L4": "PENDING"
+    "L4": "PASS"
   },
   "uploaded_version": "0.3.5",
   "uploaded_title": "招募候选刷新 | Recruitment Refresh",
   "description_sha256": "9c30c17f325cce78cba77bfc2b5f7504289da8fdcc18442212a65285fd1819f1",
   "preview_sha256": "e74c39e78c26cda68c1c1058d103213496b66cba3a2bd74e57e55d54aa6777f0",
   "final_offline_receipt": {
-    "observed_at_utc": "2026-12-09T20:12:49.493789+00:00",
+    "observed_at_utc": "2026-12-09T20:40:40.002645+00:00",
     "machine_id": "pc-20260924rtuf-f11af23c08",
-    "sha256": "7061f155bba399686b6c88157c18aef9d0b79ae9747b3eec2d6fd151783fb692"
+    "sha256": "2e3c2c8fc227453b344e80f1f0e7185022b96ba7cadb1cd7800df4487ea4e077"
   },
   "launcher_metadata": {
     "pack_name": "xatw3_campaign_utilities.pack",
@@ -119,10 +119,26 @@
   "source_code_commit": "dbd47f2f9c6921dbc97a2175ff42b0b8caba5510",
   "screenshots_status": "UPLOADED_GALLERY_AND_INLINE_BBCODE_VERIFIED",
   "anonymous_description_verification": "PASS",
-  "download_hash_verification": "PENDING",
-  "launcher_metadata_verification": "PENDING",
-  "launcher_metadata_remote": null,
-  "actual_subscription_download": null,
+  "download_hash_verification": "PASS",
+  "launcher_metadata_verification": "PASS",
+  "launcher_metadata_remote": {
+    "PACK_NAME": [
+      "xatw3_campaign_utilities.pack"
+    ],
+    "game_version": [
+      "589824"
+    ]
+  },
+  "actual_subscription_download": {
+    "status": "PASS",
+    "mod_id": "recruitment_refresh",
+    "version": "0.3.5",
+    "item_id": "3830548217",
+    "flags": 5,
+    "sha256": "ea5e3002139550378598f9f5c0bee1f5f5f9677cf06e84fd9bd31c9f47cb603a",
+    "bytes": 101179,
+    "observed_at_utc": "2026-12-09T20:39:04.926474+00:00"
+  },
   "gallery_readback": {
     "mod_id": "recruitment_refresh",
     "item_id": "3830548217",
@@ -266,7 +282,16 @@
       }
     ]
   },
-  "download_verification": null,
+  "download_verification": {
+    "status": "PASS",
+    "mod_id": "recruitment_refresh",
+    "version": "0.3.5",
+    "item_id": "3830548217",
+    "flags": 5,
+    "sha256": "ea5e3002139550378598f9f5c0bee1f5f5f9677cf06e84fd9bd31c9f47cb603a",
+    "bytes": 101179,
+    "observed_at_utc": "2026-12-09T20:39:04.926474+00:00"
+  },
   "final_steam_offline": {
     "schema": "xar.steam-offline-state-probe/v2",
     "machine_id": "pc-20260924rtuf-f11af23c08",
@@ -347,12 +372,12 @@
   "steam_final_offline_receipt": {
     "schema": "xar.steam-offline-state-probe/v2",
     "machine_id": "pc-20260924rtuf-f11af23c08",
-    "observed_at_utc": "2026-12-09T20:12:49.493789+00:00",
-    "nonce": "ff907f628dbb0eabf71aa6b90f5e7d93",
+    "observed_at_utc": "2026-12-09T20:40:40.002645+00:00",
+    "nonce": "0220de8319713f1da81b04089b36a88b",
     "reason": "observed",
     "steam": {
-      "pid": 9708,
-      "birth_filetime": "134413207352521749",
+      "pid": 20612,
+      "birth_filetime": "134413224052919897",
       "exe": "D:\\steam\\steam.exe",
       "file_version": "11.23.65.88"
     },
@@ -368,8 +393,8 @@
     "observation_method": "native_current_user_byte",
     "native_evidence": {
       "machine_id": "pc-20260924rtuf-f11af23c08",
-      "observed_at_utc": "2026-12-09T20:12:49.493789+00:00",
-      "nonce": "ff907f628dbb0eabf71aa6b90f5e7d93",
+      "observed_at_utc": "2026-12-09T20:40:40.002645+00:00",
+      "nonce": "0220de8319713f1da81b04089b36a88b",
       "module_base": "140711676477440",
       "module_size": 19959808,
       "value_rva": "18653399",
@@ -382,14 +407,14 @@
         1
       ],
       "steam_before": {
-        "pid": 9708,
-        "birth_filetime": "134413207352521749",
+        "pid": 20612,
+        "birth_filetime": "134413224052919897",
         "exe": "D:\\steam\\steam.exe",
         "file_version": "11.23.65.88"
       },
       "steam_after": {
-        "pid": 9708,
-        "birth_filetime": "134413207352521749",
+        "pid": 20612,
+        "birth_filetime": "134413224052919897",
         "exe": "D:\\steam\\steam.exe",
         "file_version": "11.23.65.88"
       },
@@ -408,7 +433,7 @@
         "mtime_ns": "1794535550000000000"
       },
       "tray_manager_pointer_rva": "18645800",
-      "tray_manager_address": "2669794431360",
+      "tray_manager_address": "2758635491712",
       "tray_state_offset": "352",
       "tray_state_samples": [
         4,
@@ -460,10 +485,19 @@
     "release_identity": "495317074cb7210a6fb94dd6a1cdf6a6f499abe6470ca84fbce4cc6eb40fbcc6",
     "completed_at_utc": "2026-11-18T09:04:09.829053+00:00"
   },
-  "public_verified_at_utc": "2026-12-09T20:13:57.742380+00:00",
-  "verification_pending": [
-    "steam_subscription_download_hash",
-    "remote_launcher_metadata"
-  ],
-  "previous_release_verified_at_utc": "2026-11-18T09:07:24.236785+00:00"
+  "public_verified_at_utc": "2026-12-09T20:40:50.718768+00:00",
+  "verification_pending": [],
+  "previous_release_verified_at_utc": "2026-11-18T09:07:24.236785+00:00",
+  "downloaded_pack_sha256": "ea5e3002139550378598f9f5c0bee1f5f5f9677cf06e84fd9bd31c9f47cb603a",
+  "downloaded_pack_bytes": 101179,
+  "last_download": {
+    "status": "PASS",
+    "mod_id": "recruitment_refresh",
+    "version": "0.3.5",
+    "item_id": "3830548217",
+    "flags": 5,
+    "sha256": "ea5e3002139550378598f9f5c0bee1f5f5f9677cf06e84fd9bd31c9f47cb603a",
+    "bytes": 101179,
+    "observed_at_utc": "2026-12-09T20:39:04.926474+00:00"
+  }
 }

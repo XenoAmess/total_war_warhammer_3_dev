@@ -1,6 +1,6 @@
 # 0.2.1 已公开发布（2026-12-10）
 
-迁移首都已更新[原工坊条目 3830651933](https://steamcommunity.com/sharedfiles/filedetails/?id=3830651933)。精确发布包通过 Windows x64 / WH3 9.0.6 单机验收。公开条目和发布内容已核对，剩余核验项目见发布回执。 [实机验收](acceptance-results-0.2.1.json) · [发布回执](workshop-publication-0.2.1.json)
+迁移首都已更新[原工坊条目 3830651933](https://steamcommunity.com/sharedfiles/filedetails/?id=3830651933)。精确发布包通过 Windows x64 / WH3 9.0.6 单机验收。公开页面、更新说明、封面、启动器元数据及实际订阅包哈希均已核对。 [实机验收](acceptance-results-0.2.1.json) · [发布回执](workshop-publication-0.2.1.json)
 
 ---
 
