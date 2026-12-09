@@ -11,3 +11,9 @@
 2026-10-31 独立实机最简验收通过：仅加载冻结正式包与独立测试分发器，未安装或启用刷新 Mod、memreader Plus。点击城镇原生迁都按钮并确认后，首都从 Zavastra 变为 Kislev；城市归属、等级、省会标记保持，独立动作序号为 1，旧刷新存档序号仍为 57。测试没有热重载生产代码，正式包也没有嵌入测试包。测试存档已清理，原偏好已按哈希恢复。
 
 L0–L3 在本次最简范围内通过；未进行同时启用、存档重载、结束回合或完整压力回归。实际回执和文件哈希见 [机器可读摘要](acceptance-results.json)。2026-10-31 已发布为[工坊条目 3830651933](https://steamcommunity.com/sharedfiles/filedetails/?id=3830651933)，L4 公开页面、标题、BBCode、封面、无前置依赖、日志及下载包哈希核验通过。按用户最新优先级，功能截图在发布后补传。发布前均取得新鲜账号空闲证据，完成后已恢复 Steam 主动离线；见 [发布记录](workshop-publication.md)。
+
+## 9.0.6 兼容性复查（2026-12-10）
+
+迁都已通过原版 `cm:change_home_region_of_faction` 实现。兼容风险主要在按钮依赖城镇面板及原版对话框。若后续面板改版，可保留同一目标、确认和执行流程，改由独立战役控件触发。该路线还需验证目标同步与快捷键或控件冲突。 [原版脚本文档](https://chadvandy.github.io/tw_modding_resources/WH3/campaign/episodic_scripting.html#function:episodic_scripting:change_home_region_of_faction)
+
+工坊的 Change Faction Capital 和 Capital Relocation 也把入口放在重命名按钮旁，同时为首都增加 20% 建筑收入。前者允许切换 AI 派系首都，后者允许切换附庸首都。作者说明未提供 9.0.6 下兼容性更好的验证证据。 [Change Faction Capital](https://steamcommunity.com/sharedfiles/filedetails/?id=2984384707) · [Capital Relocation](https://steamcommunity.com/sharedfiles/filedetails/?id=3809286091)

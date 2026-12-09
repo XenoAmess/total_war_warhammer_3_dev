@@ -1,5 +1,19 @@
 # 同类 Mod 源码调查与后续实现
 
+## 9.0.6 兼容性复查（2026-12-10）
+
+当前功能要求是在原版招募面板即时换候选，保留普通招募费用、解锁和人数规则，同时保护特殊人物与已有商队。已核对以下替代路线：
+
+| 路线 | 兼容性与功能范围 |
+| --- | --- |
+| `campaign_variables` 缩短候选存留时间 | 由原版引擎在回合推进时更新，无原生扩展或面板钩子。若与其他 Mod 修改相同变量，仍有覆盖风险。适用于愿意等待下回合的玩家。 [Faster Character Refresh](https://steamcommunity.com/sharedfiles/filedetails/?id=2820394157) · [One Turn Refresh Hero Pool](https://steamcommunity.com/sharedfiles/filedetails/?id=3452514536) |
+| 公开 Lua 生成候选 | `cm:spawn_character_to_pool` 可以加人，公开接口中未找到即时移除普通未招募候选或完整重掷其背景技能的验证方案。从地图角色移除、开局人物锁定与清理普通候选是不同的操作。单独使用生成接口会增加池人数。 [原版脚本文档](https://chadvandy.github.io/tw_modding_resources/WH3/campaign/episodic_scripting.html#function:episodic_scripting:spawn_character_to_pool) |
+| 定制或直接生成角色 | 可以减少筛选候选的时间；选择指定角色与背景、向地图或池内增加人物会改变当前的随机招募体验。 [Custom Lord Creation (Remastered)](https://steamcommunity.com/workshop/filedetails/?id=3660806424) |
+
+目前没有找到能保留上述完整行为并去掉原生依赖的同功能方案。对需要即时刷新的版本，继续按精确构建验证候选池与商队操作。回合轮换适合作为独立玩法选项，不能用于替代即时刷新验收。
+
+## 2026-10-31 调查
+
 调查日期：2026-10-31。目标仍是招募界面的即时刷新按钮和迁都；此前未完成候选刷新，不能把禁用按钮视为交付。
 
 ## 已查阅并拆包的实例
