@@ -1,3 +1,9 @@
+# 0.2.1 已公开发布（2026-12-10）
+
+迁移首都已更新[原工坊条目 3830651933](https://steamcommunity.com/sharedfiles/filedetails/?id=3830651933)。精确发布包通过 Windows x64 / WH3 9.0.6 单机验收。公开条目和发布内容已核对，剩余核验项目见发布回执。 [实机验收](acceptance-results-0.2.1.json) · [发布回执](workshop-publication-0.2.1.json)
+
+---
+
 # 0.2.0 已公开发布（2026-11-11）
 
 已更新原工坊条目 [3830651933](https://steamcommunity.com/sharedfiles/filedetails/?id=3830651933)，中英更新说明、公开正文、图库、启动器元数据及真实订阅下载包哈希均已核对。联机为实验性实现，按用户要求未做联机实机验收；单机验收见对应精确包记录。Steam 已恢复普通客户端主动离线，临时调试端口关闭。[发布回执](workshop-publication-0.2.0.json)。以下为历史记录。

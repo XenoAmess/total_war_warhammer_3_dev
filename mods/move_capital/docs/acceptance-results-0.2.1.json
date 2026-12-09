@@ -2,7 +2,7 @@
   "schema_version": 1,
   "mod_id": "move_capital",
   "version": "0.2.1",
-  "release_status": "ACCEPTED_PENDING_WORKSHOP_PUBLICATION",
+  "release_status": "PUBLISHED_PUBLIC_DOWNLOAD_VERIFICATION_PENDING",
   "target_game_version": "9.0.6.0",
   "target_steam_build": 27229048,
   "release_pack_sha256": "9b6bf0f1dd2430c53605513a9c5175687ef0bfb15c1fd8b6bb699cbd25c62769",
@@ -81,5 +81,12 @@
     },
     "action_log_sha256": "2d7dc956da77b0c3d62197b9c328e401ae27bc65a9f7e6b37797b8309cade039",
     "cold_reload_log_sha256": "417417ee3734a785c2156fee69576779d1898a0843da4039019f230f0a2f6f26"
-  }
+  },
+  "workshop_upload_performed": true,
+  "published_at_utc": "2026-12-09T20:14:55+00:00",
+  "publication_pending": [
+    "steam_subscription_download_hash",
+    "remote_launcher_metadata"
+  ],
+  "publication_record": "workshop-publication-0.2.1.json"
 }

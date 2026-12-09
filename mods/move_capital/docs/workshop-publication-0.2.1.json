@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "status": "PUBLISHED_PUBLIC_DOWNLOAD_VERIFICATION_PENDING",
+  "mod_id": "move_capital",
+  "version": "0.2.1",
+  "item_id": "3830651933",
+  "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830651933",
+  "game_version": "9.0.6.0",
+  "target_steam_build": 27229048,
+  "source_commit": "dbd47f2f9c6921dbc97a2175ff42b0b8caba5510",
+  "pack_sha256": "9b6bf0f1dd2430c53605513a9c5175687ef0bfb15c1fd8b6bb699cbd25c62769",
+  "pack_bytes": 33934,
+  "published_at_utc": "2026-12-09T20:14:55+00:00",
+  "verified_at_utc": "2026-12-09T20:17:23.774595+00:00",
+  "acceptance_file": "acceptance-results-0.2.1.json",
+  "description_sha256": "b0ee9b70d29aad71e25a8169bf1bc27b4efb7d136e8822f9e6083efcda6d521a",
+  "change_notes_sha256": "7115c0e3d037bf42980326d9b4c67812c79d0a244bf29fd673c830554ea88bfb",
+  "public_details": {
+    "status": "PASS",
+    "description_and_file_size_match": true,
+    "visibility": "public"
+  },
+  "public_page_checks": {
+    "main": "PASS",
+    "changelog": "PASS",
+    "cover": "PASS"
+  },
+  "subscription_download": null,
+  "remote_launcher_metadata": null,
+  "verification_pending": [
+    "steam_subscription_download_hash",
+    "remote_launcher_metadata"
+  ],
+  "native_multiplayer": "NOT_RUN",
+  "steam_final_offline": true,
+  "steam_offline_receipt": {
+    "observed_at_utc": "2026-12-09T20:17:06.138763+00:00",
+    "machine_id": "pc-20260924rtuf-f11af23c08",
+    "sha256": "5a981a91b38e32b16735c9518c9743387cf6f05366bba099831baa2db580f04f"
+  },
+  "account_activity_before_upload": {
+    "owner": "76561198273714027",
+    "status": "PUBLIC_PRESENCE_IDLE",
+    "online_state": "online",
+    "observed_at_utc": "2026-12-09T20:15:16.943108+00:00",
+    "server_date": "Wed, 09 Dec 2026 20:14:46 GMT",
+    "source": "steam_community_public_profile_html",
+    "response_sha256": "0b6a5fb1f7a75e13324665377ac82cb4fd9d204e4b7e7f2e192f9dc77e136842"
+  }
+}
