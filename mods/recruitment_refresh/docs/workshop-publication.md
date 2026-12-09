@@ -1,3 +1,9 @@
+# 0.3.5 已公开发布（2026-12-10）
+
+招募候选刷新已更新[原工坊条目 3830548217](https://steamcommunity.com/sharedfiles/filedetails/?id=3830548217)。精确发布包通过 Windows x64 / WH3 9.0.6 单机验收。公开条目和发布内容已核对，剩余核验项目见发布回执。 [实机验收](acceptance-results-0.3.5.json) · [发布回执](workshop-publication-0.3.5.json)
+
+---
+
 # 0.3.3 已公开发布（2026-11-18）
 
 已更新[原工坊条目 3830548217](https://steamcommunity.com/sharedfiles/filedetails/?id=3830548217)，修复混矮独立运输将领面板缺少刷新入口，以及多法术系领主刷新后返回默认法术系的问题。正式包 98,161 字节，SHA-256 `51af917201f2b82aac216783b3b5291ac8198671a444182c9f3a15b0cfbe73cd`，与 197 项离线测试及混矮精确冷启动实机验收包一致。中文公开正文与双语更新日志、启动器元数据、前置依赖、封面和原有三张图库图片均核对通过；真实订阅下载包哈希相同，订阅包离线前端载入身份核对通过。本次没有改动或重发迁都 0.2.0，也没有把前端载入记作新增业务实测。见[精确包验收](acceptance-results-0.3.3.json)、[DLC 实机报告](dlc-compatibility-20261118.md)和[发布回执](workshop-publication-0.3.3.json)。

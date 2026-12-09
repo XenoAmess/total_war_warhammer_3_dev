@@ -1,15 +1,14 @@
 {
   "schema_version": 1,
   "mod_id": "recruitment_refresh",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "release_status": "PUBLISHED_PUBLIC_DOWNLOAD_VERIFICATION_PENDING",
-  "recorded_at_utc": "2026-11-18T13:13:58.634614+00:00",
-  "source_commit": "6ce2c366ba202117e44c55dca894454a92238423",
-  "source_parent_commit": "8b6e9b52a2a7169cb875a997d81760d06a029cc5",
-  "pack_sha256": "0d28ee92aa0bf1f5a9c3d7d7331fec682ece2def45c90341f084726607d3bf9d",
-  "release_pack_sha256": "0d28ee92aa0bf1f5a9c3d7d7331fec682ece2def45c90341f084726607d3bf9d",
-  "pack_bytes": 98307,
-  "release_identity": "5a958457fb30b620e246ee928b180244cb0ba5a148c41c4edb5cf16936e84bbe",
+  "target_game_version": "9.0.6.0",
+  "target_steam_build": 27229048,
+  "staged_game_exe_sha256": "1cc5f0d28af854586e1c66322954bab63b3ce08c3c3cf4121772cbe5a23c4b1e",
+  "game_pe_identity_hex": "4d16126b00f0ce0f",
+  "release_pack_sha256": "ea5e3002139550378598f9f5c0bee1f5f5f9677cf06e84fd9bd31c9f47cb603a",
+  "pack_bytes": 101179,
   "L0": "PASS",
   "L1": "PASS",
   "L2": "PASS",
@@ -17,34 +16,103 @@
   "L4": "PENDING",
   "offline_tests": {
     "shared": 90,
-    "mod": 109,
-    "total": 199,
+    "mod": 110,
     "status": "PASS",
-    "regressions_red_before_fix": true,
     "deterministic_build": true,
-    "pack_round_trip": true,
-    "lua_compile_files": 6
+    "pack_round_trip": true
   },
-  "native_report": "dlc-compatibility-20261118-round2.json",
-  "native_cold_package": true,
-  "tracked_payload_matches_pack": true,
-  "cleanup": "acceptance-0.3.4/cleanup.json",
-  "steam_offline": true,
+  "static_binary_checks": {
+    "ordinary_cleanup_initialization": [
+      "9.0.5.0",
+      "9.0.6.0"
+    ],
+    "caravan_initializer_corresponding_callsites": 5,
+    "caravan_skill_reset_and_cleanup_routes_checked": true
+  },
+  "previous_build_smoke": {
+    "game_version": "9.0.5.0",
+    "steam_build": 26403568,
+    "native_fixture_log_sha256": "9b7032056ed01b211084c61121e8f73a32867adbc8acce5dae04981d58be0314",
+    "steam_active_offline": true,
+    "campaign_script_loaded": true,
+    "old_save_load": "INCONCLUSIVE_CAMPAIGN_FIRST_TICK_NOT_REACHED"
+  },
+  "target_build_smoke": {
+    "installed_steam_build": 27229048,
+    "installed_exe_matches_staged_sha256": true,
+    "steam_active_offline": true,
+    "campaign_script_loaded": true,
+    "campaign_ui_created": true,
+    "campaign_first_tick": "PASS",
+    "windows_session_at_checkpoint": "LOCKED",
+    "native_fixture_log_sha256": "c6ff6c7e3e737290632844a37d649f1a993d3ee4f78ea139bc0c50c6e2dbc002"
+  },
+  "scope": "Windows x64 WH3 9.0.6 single-player Bhashiva: load an earlier save, refresh ordinary Sawai lords, Life Clawspeakers and Sawai caravan offers from the native panels, hire the new caravan with the matching native escorts, and cold reload the saved campaign. Native multiplayer and hero hiring remain unverified.",
+  "recorded_at_utc": "2026-12-09T20:09:38.287517+00:00",
+  "native_checks": {
+    "old_save_loaded": true,
+    "cold_save_reload": {
+      "status": "PASS",
+      "steam_build": 27229048,
+      "sha256": "f4b7007e8364958f57328f214abc8b659bd5d93892a261a0f97b2812761625e9",
+      "bytes": 10653439,
+      "before_snapshot_sha256": "96f0293fbad89b543a94e8982ae2b7338dc641a0b785e9eaefb83a6269797085",
+      "after_snapshot_sha256": "3f7ac5cabb495aea6bec34d76495449adf03f6571bb8a2030b921403af1f27dd",
+      "fields": [
+        "capital",
+        "capital_release",
+        "capital_state",
+        "faction",
+        "owned_caravans",
+        "pool_fingerprints",
+        "refresh_release",
+        "refresh_state",
+        "turn"
+      ],
+      "previous_pid": 7592,
+      "reload_pid": 8552,
+      "steam_active_offline": true,
+      "observed_at_utc": "2026-12-09T20:07:56.390652+00:00"
+    },
+    "campaign": "main_warhammer",
+    "faction": "wh3_cp1_cth_tiger_warriors",
+    "single_player": true,
+    "paired_mods": {
+      "recruitment_refresh": "0.3.5",
+      "move_capital": "0.2.1"
+    },
+    "game_exe_sha256": "1cc5f0d28af854586e1c66322954bab63b3ce08c3c3cf4121772cbe5a23c4b1e",
+    "life_clawspeaker_refresh": {
+      "before": 3,
+      "after": 3,
+      "returned_to_lore": true,
+      "evidence_sha256": "cf4ca77e0789bac0fd8e2dedfbf7b6f24bfce771d342c4fc60715d18d7d927ce"
+    },
+    "caravan_refresh": {
+      "before": 1,
+      "after": 1,
+      "owned_preserved": true,
+      "evidence_sha256": "eb070a9b57e6f75dfe6242f7ba4ca0b49914e5779f8168bf560b7e2b7cc7d4ac"
+    },
+    "caravan_hire": {
+      "price": 750,
+      "matched_vanilla_escorts": true,
+      "evidence_sha256": "e888b6e8f7295875e0b9fa6996f23518fe4756c01d700fd1a816b3621f2d8c1b"
+    },
+    "ordinary_sawai_refresh_after_cold_reload": {
+      "before": 3,
+      "after": 3,
+      "evidence_sha256": "d6ca94a53e2e861349392b3bbf1ee9361bbc8c22862529beba0b271c840d42fe"
+    },
+    "life_clawspeaker_hire_control": "INACTIVE_IN_TEST_SAVE",
+    "action_log_sha256": "2d7dc956da77b0c3d62197b9c328e401ae27bc65a9f7e6b37797b8309cade039",
+    "cold_reload_log_sha256": "417417ee3734a785c2156fee69576779d1898a0843da4039019f230f0a2f6f26"
+  },
   "workshop_upload_performed": true,
-  "acceptance_scope": "Incremental exact-package offline single-player DLC acceptance: Bhashiva Clawspeaker lores and Sawai caravan/ordinary pool; four Thanquol Verminlords, native hire and persistence; jointly enabled with unchanged Move Capital 0.2.0. Fixtures and scope limits remain explicit.",
-  "limitations": [
-    "No complete caravan journey/return, full original ritual/training/research/unlock construction or native multiplayer credit.",
-    "Other newly owned DLC campaigns and finite families are not individually native-tested.",
-    "Verminlord extra-trait signatures were empty; no new nonempty trait-copy credit.",
-    "Ordinary Bhashiva Sawai hire was blocked by native army cap 1/1, not credited.",
-    "The final Bhashiva 0.3.4 save is retained but not reloaded in this session; Bhashiva actual 0.3.3 refreshed-state upgrade and Thanquol final 0.3.4 refreshed-state reload passed."
-  ],
-  "publication_record": "workshop-publication-0.3.4.json",
-  "published_at_utc": "2026-11-18T13:34:30+00:00",
-  "public_verified_at_utc": "2026-11-18T13:39:28.436579+00:00",
+  "published_at_utc": "2026-12-09T20:10:45+00:00",
   "publication_pending": [
-    "Remote launcher metadata readback",
-    "Real subscribed package download/hash",
-    "Downloaded subscription frontend identity mount"
-  ]
+    "steam_subscription_download_hash",
+    "remote_launcher_metadata"
+  ],
+  "publication_record": "workshop-publication-0.3.5.json"
 }
