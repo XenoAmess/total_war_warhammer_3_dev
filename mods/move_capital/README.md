@@ -1,6 +1,6 @@
 # Move Capital
 
-**0.2.1 targets WH3 9.0.6** and passes the offline suite. Native settlement-panel and relocation checks on the target build are pending. [Candidate acceptance](docs/acceptance-results-0.2.1.json)
+**0.2.1 targets WH3 9.0.6**. The offline suite and a native single-player Bhashiva run passed. The run covered settlement-panel relocation, settlement and recruitment-pool preservation, and a cold reload of the moved capital. [Acceptance results](docs/acceptance-results-0.2.1.json)
 
 第二批 DLC 补验：与招募刷新 0.3.4 共同启用，巴什瓦从泰坦谷迁往卡拉克·阿佐恩通过原生按钮及确认验收。建筑、等级、所有权、省会标志、候选与已有运输队保持；后续刷新、雇用、派遣及过回合首都保持通过。城镇转让是准备夹具；普通扫威雇用仍受原版军队上限 1/1 阻止，不计为雇用通过。Thanquol 迁都、新首都正常雇用及两个 Mod 的实际操作状态冷启动存读档也已通过；测试装载已恢复，Steam 主动离线。本 Mod 源码与 0.2.0 包均未改变，见[第二批验收记录](docs/dlc-compatibility-20261118-round2.json)。
 

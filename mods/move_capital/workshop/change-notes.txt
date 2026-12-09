@@ -1,6 +1,6 @@
-0.2.0 — 实验性联机同步 / Experimental multiplayer
-- 全端请求、版本/状态比对、执行结果核对及中断保护；单机迁都流程保持，无新增依赖。
-- 全部玩家需要完全相同的 Mod 包。操作前保留存档；部分执行或失步不能自动回滚。
-- 已通过 9.0.5 基斯里夫单机迁都与 UI 回归。联机仅做离线模拟，未做联机实机验收，不保证无失步。
+0.2.1 — 适配《战锤 3》9.0.6 / WH3 9.0.6 compatibility
+- 更新《战锤 3》9.0.6 启动器和联机版本标识。
+- 巴什瓦单机实测城镇按钮、确认、迁都，以及城镇与招募池状态。
+- 保存后完整重启游戏，确认新首都和两项 Mod 的状态仍正确。原生联机仍未实测。
 
-Adds experimental all-peer requests, version/state voting, result checks and interruption guards. SP workflow and dependency-free installation remain. Every player needs the same package. Kislev single-player native regression passed on 9.0.5; multiplayer native acceptance was NOT performed. No OOS-prevention or automatic rollback guarantee; keep a pre-operation save.
+Updates launcher and multiplayer version identifiers for WH3 9.0.6. Verified the settlement button, confirmation, relocation and preservation of settlement and recruitment-pool state in a single-player Bhashiva campaign. A cold reload preserved the new capital and the state of both mods. Native multiplayer was not tested.

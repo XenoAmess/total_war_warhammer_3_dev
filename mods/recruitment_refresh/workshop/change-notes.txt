@@ -1,7 +1,6 @@
-0.3.4 — 巴什瓦商队面板恢复与 DLC 补验 / Bhashiva caravan reopening and DLC validation
-- 修复巴什瓦长牙之路刷新后招募面板没有重新打开的问题，完成后恢复其专属商队招募页。
-- 199 项离线测试通过；最终冷启动包直接通过爪语者生命／野兽／阴影系刷新和法术系恢复，以及巴什瓦运输将领刷新、雇用与护卫、派遣、空池、在途／待命保护。
-- 四种灾祸领主（Verminlord）分别通过 1→1 刷新和正常雇用，各扣 1000、等级 1；其他池和默认技能保持。与迁都 0.2.0 共同验收巴什瓦和 Thanquol；实际刷新、雇用、迁都后的存档冷启动读取状态保持。
-- 原版解锁、费用与容量限制保持。科技瞬时研究、原版候选生成功能、NPC 城镇转让及一次人物移位为测试夹具，不算完整仪式、研究或攻城流程。其他 DLC 派系／有限池未逐项实测，完整商队往返、训练和原生联机未验收。
+0.3.5 — 适配《战锤 3》9.0.6 / WH3 9.0.6 compatibility
+- 适配《战锤 3》9.0.6 的候选清理和商队初始化。
+- 巴什瓦单机实测旧档载入、普通扫威领主刷新、生命系爪语者刷新、商队刷新和原生雇用。
+- 保存后完整重启游戏，核对两项 Mod 状态、候选池、已雇用商队和迁都结果。原生联机仍未实测。
 
-Fixes Bhashiva caravan recruitment staying closed after refresh by reopening its dedicated caravan page. 199 offline tests passed. Bhashiva and four Verminlord types now directly tested: Clawspeaker Life/Beasts/Shadows refresh and lore restoration; Bhashiva offer identity/background, native hiring and matching escorts, dispatch, empty pools and idle/active protection; each Verminlord refreshed at 1->1 and hired normally for 1000 at rank 1. Move Capital 0.2.0 was enabled for Bhashiva/Thanquol compatibility, and actual refreshed/hired/relocated state survived cold save/reload. Instant technology research, original candidate-generation functions, NPC settlement transfers and one lord move were fixtures, not full ritual/research/conquest playthroughs. Normal unlock/cost/capacity rules remain. Other DLC factions/finite types were not individually tested; full caravan return journeys, training and native multiplayer remain untested.
+Updates native candidate cleanup and caravan background initialization for WH3 9.0.6. Verified an older Bhashiva save, ordinary Sawai lord and Life Clawspeaker refresh, and native hiring of a refreshed caravan leader in single-player. A cold reload preserved both mods’ state, the checked pools, the hired caravans and the capital change. Native multiplayer was not tested.
