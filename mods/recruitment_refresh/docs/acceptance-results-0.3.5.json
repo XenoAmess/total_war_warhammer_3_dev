@@ -26,5 +26,13 @@
     "caravan_initializer_corresponding_callsites": 5,
     "caravan_skill_reset_and_cleanup_routes_checked": true
   },
+  "previous_build_smoke": {
+    "game_version": "9.0.5.0",
+    "steam_build": 26403568,
+    "native_fixture_log_sha256": "9b7032056ed01b211084c61121e8f73a32867adbc8acce5dae04981d58be0314",
+    "steam_active_offline": true,
+    "campaign_script_loaded": true,
+    "old_save_load": "INCONCLUSIVE_CAMPAIGN_FIRST_TICK_NOT_REACHED"
+  },
   "scope": "The 9.0.6 executable came from Steam staging. These checks read the binary and do not execute game functions or verify recruitment, caravan hiring or saves on 9.0.6."
 }

@@ -19,5 +19,13 @@
     "deterministic_build": true,
     "pack_round_trip": true
   },
+  "previous_build_smoke": {
+    "game_version": "9.0.5.0",
+    "steam_build": 26403568,
+    "native_fixture_log_sha256": "9b7032056ed01b211084c61121e8f73a32867adbc8acce5dae04981d58be0314",
+    "steam_active_offline": true,
+    "campaign_script_loaded": true,
+    "old_save_load": "INCONCLUSIVE_CAMPAIGN_FIRST_TICK_NOT_REACHED"
+  },
   "scope": "The 0.2.1 candidate targets the 9.0.6 release. Its settlement button, confirmation and vanilla capital change on that build still need native verification."
 }
