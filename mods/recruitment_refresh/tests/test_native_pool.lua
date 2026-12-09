@@ -66,6 +66,28 @@ test('unknown_build_never_scans_functions_or_reads_objects', function()
     check(not bridge.remove({}) and scans == 0 and calls == 0)
 end)
 
+test('verified_9_0_6_identity_still_requires_native_signatures', function()
+    local scans = 0
+    local mr = known_build({
+        call = function() error('must not call the engine during initialization') end,
+        ud_topointer = function() error('must not inspect objects') end,
+        find_pattern = function()
+            scans = scans + 1
+            return nil, 0
+        end
+    })
+    local read = mr.read
+    mr.read = function(p, o, n)
+        if o == 0x108 then return '\077\022\018\107' end
+        if o == 0x150 then return '\000\240\206\015' end
+        return read(p, o, n)
+    end
+    local bridge = native_pool_module.new({_G = {memreader_plus = mr}})
+    check(not bridge.initialize() and bridge.build == '9.0.6.0')
+    check(bridge.reason == 'native_signature_mismatch' and scans == 2)
+    check(not bridge.remove({}))
+end)
+
 test('missing_or_malformed_image_identity_never_scans', function()
     for _, mode in ipairs({'missing_base','bad_dos','bad_pe_offset','bad_signature','bad_image_size'}) do
         local mr=known_build({call=function() error('must not call') end,

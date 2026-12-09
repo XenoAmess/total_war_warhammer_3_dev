@@ -1,6 +1,6 @@
 -- Uses the engine's own candidate expiry cleanup, followed by its vector cleanup.
 -- No object bytes, names, skill trees, or allocator-owned pointers are written by Lua.
--- The signatures and layouts below were verified on WH3 9.0.4/9.0.5, Windows x64.
+-- The native signatures and layout checks are specific to WH3 on Windows x64.
 local M = {}
 local policy = require('script.campaign.xatw3_campaign_utilities.recruitment_policy')
 
@@ -14,14 +14,49 @@ local NULL = string.rep('\0', 8)
 -- A matching function signature alone does not qualify object layouts.
 local BUILDS = {
     ['\244\198\206\106\0\144\2\14'] = '9.0.4.0',
-    ['\11\160\226\106\0\160\83\14'] = '9.0.5.0'
+    ['\11\160\226\106\0\160\83\14'] = '9.0.5.0',
+    ['\077\022\018\107\000\240\206\015'] = '9.0.6.0'
 }
 
--- Exact 9.0.5 skill initialization route; ordinary pool support is independent.
+-- The caravan initializer and skill reset depend on the verified engine build.
 local BACKGROUND_SIGNATURE = '48 89 5C 24 08 48 89 6C 24 10 48 89 74 24 18 57 41 54 41 55 41 56 41 57 48 83 EC 50 45 8A E1 4D 8B F8 4C 8B F2 4C 8B E9'
 local BACKGROUND_CODE = '\072\137\092\036\008\072\137\108\036\016\072\137\116\036\024\087\065\084\065\085\065\086\065\087\072\131\236\080\069\138\225\077\139\248\076\139\242\076\139\233\232\023\033\183\253\232\014\030\189\253\072\139\216\232\010\033\183\253\232\001\030\189\253\072\139\248\051\237\073\139\134\168\003\000\000\072\139\176\224\000\000\000\072\139\118\016\077\137\125\056\073\057\174\136\013\000\000\116\031\073\139\206\232\197\182\210\255\073\139\206\072\139\088\008\232\185\182\210\255\072\139\184\024\003\000\000\072\139\127\008\073\139\142\168\003\000\000\076\139\206\073\139\151\248\001\000\000\073\139\135\240\001\000\000\064\136\108\036\056\076\139\129\160\000\000\000\072\139\082\008\072\139\064\008\064\136\108\036\048\073\139\072\032\076\139\199\072\137\084\036\040\072\139\211\072\137\068\036\032\232\040\198\255\255\072\139\232\065\198\069\097\001\232\103\029\189\253\073\139\150\136\013\000\000\076\139\203\072\137\068\036\064\076\139\197\198\068\036\056\000\073\139\205\068\136\100\036\048\072\137\116\036\040\072\137\124\036\032\232\085\250\255\255\073\139\135\248\001\000\000\076\141\092\036\080\073\139\091\048\073\139\107\056\073\139\115\064\138\136\204\001\000\000\065\136\077\096\073\139\227\065\095\065\094\065\093\065\092\095\195'
 local BACKGROUND_NESTED = '\072\139\196\076\137\072\032\076\137\064\024\072\137\080\016\072\137\072\008\085\083\086\087\065\084\065\085\065\086\065\087\072\141\104\185\072\129\236\184\000\000\000\069\051\228\073\139\249\077\139\240\072\139\241\068\056\101\127\116\024\232\131\192\253\255\072\141\078\024\232\102\096\228\253\076\137\102\064\068\137\102\076\235\014\068\056\165\135\000\000\000\116\005\232\098\192\253\255'
 local BACKGROUND_CLEAR = '\072\137\092\036\008\072\137\116\036\016\087\072\131\236\032\139\121\004\072\139\241\072\139\089\008\072\193\231\004\072\003\251\235\012\072\139\203\232\182\072\054\255\072\131\195\016\072\059\223\117\239\131\102\004\000\072\139\116\036\056\072\139\092\036\048\072\131\196\032\095\195'
+
+local BACKGROUND_CHECKS = {
+    ['9.0.5.0'] = {
+        signature = BACKGROUND_SIGNATURE, initializer = BACKGROUND_CODE,
+        reset_call = 0x102, reset = BACKGROUND_NESTED,
+        cleanup_call = 0x3c, cleanup = BACKGROUND_CLEAR
+    },
+    ['9.0.6.0'] = {
+        signature = '48 8B C4 48 89 58 08 48 89 68 10 48 89 70 18 48 89 78 20 41 54 41 56 41 57 48 83 EC 40 45 8A E1 4D 8B F0 48 8B EA 4C 8B F9',
+        initializer = '\072\139\196\072\137\088\008\072\137\104\016\072\137\112\024\072\137\120\032\065\084\065\086\065'
+            .. '\087\072\131\236\064\069\138\225\077\139\240\072\139\234\076\139\249\232\146\024\182\253\232\177'
+            .. '\164\190\253\072\139\216\232\133\024\182\253\232\164\164\190\253\072\139\248\072\139\133\168\003'
+            .. '\000\000\072\139\176\224\000\000\000\072\139\118\016\077\137\119\056\072\131\189\136\013\000\000'
+            .. '\000\116\031\072\139\205\232\245\024\211\255\072\139\205\072\139\088\008\232\233\024\211\255\072'
+            .. '\139\184\024\003\000\000\072\139\127\008\072\139\141\168\003\000\000\076\139\206\073\139\150\248'
+            .. '\001\000\000\073\139\134\240\001\000\000\198\068\036\056\000\076\139\129\160\000\000\000\072\139'
+            .. '\082\008\072\139\064\008\198\068\036\048\000\073\139\072\032\076\139\199\072\137\084\036\040\072'
+            .. '\139\211\072\137\068\036\032\232\232\197\255\255\198\068\036\056\000\076\139\203\068\136\100\036'
+            .. '\048\076\139\192\065\198\071\097\001\073\139\207\072\139\149\136\013\000\000\072\137\116\036\040'
+            .. '\072\137\124\036\032\232\130\250\255\255\073\139\134\248\001\000\000\072\139\092\036\096\072\139'
+            .. '\108\036\104\072\139\116\036\112\138\136\204\001\000\000\072\139\124\036\120\065\136\079\096\072'
+            .. '\131\196\064\065\095\065\094\065\092\195',
+        reset_call = 0xf5,
+        reset = '\072\139\196\072\137\088\032\076\137\064\024\072\137\080\016\072\137\072\008\085\086\087\065\084'
+            .. '\065\085\065\086\065\087\072\141\104\193\072\129\236\144\000\000\000\069\051\237\073\139\241\077'
+            .. '\139\248\076\139\241\068\056\109\119\116\024\232\228\191\253\255\073\141\078\024\232\147\087\228'
+            .. '\253\077\137\110\064\069\137\110\076\235\011\068\056\109\127\116\005\232\198\191\253\255\069\057'
+            .. '\110\004',
+        cleanup_call = 0x3b,
+        cleanup = '\072\137\092\036\008\072\137\116\036\016\087\072\131\236\032\139\121\004\072\139\241\072\139\089'
+            .. '\008\072\193\231\004\072\003\251\235\012\072\139\203\232\102\091\064\255\072\131\195\016\072\059'
+            .. '\223\117\239\131\102\004\000\072\139\116\036\056\072\139\092\036\048\072\131\196\032\095\195'
+    }
+}
 
 function M.new(environment)
     environment = environment or getfenv(2)
@@ -182,18 +217,19 @@ function M.new(environment)
     -- on 9.0.5. Keep their engine-owned recruitment identity and reset only a
     -- pristine, unhired character's skills through the original initializer.
     local function background_context(details)
-        assert(self.ready and self.build == '9.0.5.0', 'caravan background build unverified')
+        local checks = BACKGROUND_CHECKS[self.build]
+        assert(self.ready and checks, 'caravan background build unverified')
         assert(policy.caravan(details:character_subtype_key()), 'not a caravan')
         local _, _, _, _, dp, fp = locate(details, true)
         local skills = pristine_skills(details, dp)
         if not background_initializer then
-            local address, matches = mr.find_pattern(BACKGROUND_SIGNATURE)
-            assert(matches == 1 and mr.read(address, 0, #BACKGROUND_CODE) == BACKGROUND_CODE,
+            local address, matches = mr.find_pattern(checks.signature)
+            assert(matches == 1 and mr.read(address, 0, #checks.initializer) == checks.initializer,
                 'caravan skill initializer changed')
-            local nested = checked_call_target(address, 0x102)
-            assert(mr.read(nested, 0, #BACKGROUND_NESTED) == BACKGROUND_NESTED,
+            local nested = checked_call_target(address, checks.reset_call)
+            assert(mr.read(nested, 0, #checks.reset) == checks.reset,
                 'caravan skill reset route changed')
-            assert(mr.read(checked_call_target(nested, 0x3c), 0, #BACKGROUND_CLEAR) == BACKGROUND_CLEAR,
+            assert(mr.read(checked_call_target(nested, checks.cleanup_call), 0, #checks.cleanup) == checks.cleanup,
                 'caravan skill cleanup changed')
             background_initializer = address
         end
@@ -219,7 +255,7 @@ function M.new(environment)
 
     local function removable(details)
         if details and policy.finite(details:character_subtype_key()) then
-            assert(self.build == '9.0.5.0', 'special skill build unverified')
+            assert(BACKGROUND_CHECKS[self.build], 'special skill build unverified')
         end
         local pool, slot, array, count, dp = locate(details)
         if policy.finite(details:character_subtype_key()) then pristine_skills(details, dp) end

@@ -106,7 +106,7 @@ function M.new(logic, environment)
         if current ~= request.expected or not logic.capital_eligible(target, request.faction, current) then
             return false, 'stale_or_invalid_target'
         end
-        return true, sync.fields({'0.2.0', require('script.xatw3_release_move_capital'), sync.identity(), self.state.next_sequence, current, target.owner,
+        return true, sync.fields({'0.2.1', require('script.xatw3_release_move_capital'), sync.identity(), self.state.next_sequence, current, target.owner,
             target.level, tostring(target.province_capital)})
     end
 

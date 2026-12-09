@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "mod_id": "move_capital",
+  "version": "0.2.1",
+  "release_status": "CANDIDATE_PENDING_9_0_6_NATIVE_ACCEPTANCE",
+  "target_game_version": "9.0.6.0",
+  "target_steam_build": 27229048,
+  "release_pack_sha256": "9b6bf0f1dd2430c53605513a9c5175687ef0bfb15c1fd8b6bb699cbd25c62769",
+  "pack_bytes": 33934,
+  "L0": "PASS",
+  "L1": "PASS",
+  "L2": "PENDING",
+  "L3": "PENDING",
+  "L4": "PENDING",
+  "offline_tests": {
+    "shared": 90,
+    "mod": 49,
+    "status": "PASS",
+    "deterministic_build": true,
+    "pack_round_trip": true
+  },
+  "scope": "The 0.2.1 candidate targets the 9.0.6 release. Its settlement button, confirmation and vanilla capital change on that build still need native verification."
+}

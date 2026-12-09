@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "move_capital",
   "title": "迁移首都 | Move Capital",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "pack_name": "xatw3_move_capital.pack",
   "languages": [
     "zh-CN",
@@ -11,7 +11,7 @@
   "default_language": "zh-CN",
   "localisation_pack_path": "text/db/xatw3_move_capital.loc",
   "workshop": {
-    "game_version": "9.0.5.0",
+    "game_version": "9.0.6.0",
     "required_items": [],
     "tags": [
       "mod",
