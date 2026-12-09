@@ -27,5 +27,15 @@
     "campaign_script_loaded": true,
     "old_save_load": "INCONCLUSIVE_CAMPAIGN_FIRST_TICK_NOT_REACHED"
   },
-  "scope": "The 0.2.1 candidate targets the 9.0.6 release. Its settlement button, confirmation and vanilla capital change on that build still need native verification."
+  "target_build_smoke": {
+    "installed_steam_build": 27229048,
+    "installed_exe_matches_staged_sha256": true,
+    "steam_active_offline": true,
+    "campaign_script_loaded": true,
+    "campaign_ui_created": true,
+    "campaign_first_tick": "PENDING",
+    "windows_session_at_checkpoint": "LOCKED",
+    "native_fixture_log_sha256": "c6ff6c7e3e737290632844a37d649f1a993d3ee4f78ea139bc0c50c6e2dbc002"
+  },
+  "scope": "The 0.2.1 campaign script loaded during an offline launch of installed 9.0.6. Its settlement button, confirmation and vanilla capital change on that build still need native verification."
 }

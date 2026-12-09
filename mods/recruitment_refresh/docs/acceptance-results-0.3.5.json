@@ -34,5 +34,15 @@
     "campaign_script_loaded": true,
     "old_save_load": "INCONCLUSIVE_CAMPAIGN_FIRST_TICK_NOT_REACHED"
   },
-  "scope": "The 9.0.6 executable came from Steam staging. These checks read the binary and do not execute game functions or verify recruitment, caravan hiring or saves on 9.0.6."
+  "target_build_smoke": {
+    "installed_steam_build": 27229048,
+    "installed_exe_matches_staged_sha256": true,
+    "steam_active_offline": true,
+    "campaign_script_loaded": true,
+    "campaign_ui_created": true,
+    "campaign_first_tick": "PENDING",
+    "windows_session_at_checkpoint": "LOCKED",
+    "native_fixture_log_sha256": "c6ff6c7e3e737290632844a37d649f1a993d3ee4f78ea139bc0c50c6e2dbc002"
+  },
+  "scope": "The installed 9.0.6 executable matches the Steam-staged binary used for static checks. Both candidate packs loaded their campaign scripts during an offline launch. Recruitment, caravan hiring and save behavior on 9.0.6 are still pending."
 }
